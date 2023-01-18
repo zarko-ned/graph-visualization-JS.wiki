@@ -1,0 +1,1 @@
+Simple text about graph.
