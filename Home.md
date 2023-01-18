@@ -12,5 +12,5 @@ Following the example of other libraries that already exist, such as networkx in
 
 An additional great possibility is to use this interface to generate **web pages that will contain graphs**. Combining data science and interactive web pages can make a serious web project. 
 
-This project relies on the embedded javascript library d3.js. Therefore, it is not necessary to install any packages or modules, which is another advantage of this interface.
+This project relies on the embedded javascript library [D3.js](https://github.com/zarko-ned/graph-visualization-JS/wiki/About-D3.js). Therefore, it is not **necessary to install any packages or modules**, which is another advantage of this interface.
  
