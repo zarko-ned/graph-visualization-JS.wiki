@@ -17,7 +17,7 @@ An additional great possibility is to use this interface to generate **web pages
 This project relies on the embedded javascript library [D3.js](https://github.com/zarko-ned/graph-visualization-JS/wiki/About-D3.js). Therefore, it is not **necessary to install any packages or modules**, which is another advantage of this interface.
 
 # Project structure
-📖 In the text that follows, the structure of the project and the method of use will be specified.
+🚧 In the text that follows, the structure of the project and the method of use will be specified.
 
 This project consists of a [HTML page](https://github.com/zarko-ned/graph-visualization-JS/wiki/HTML-(index)-page) where all the code developed by the developer should be written, and five modules: [`Standard.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Standard.js-module), [`Visualization.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Visualization.js-module), [`Nodes.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Nodes.js-module), [`Links.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Links.js-module), [`Algorithms.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Algorithms.js).
  
