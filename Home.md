@@ -19,5 +19,5 @@ This project relies on the embedded javascript library [D3.js](https://github.co
 # Project structure
 📖 In the text that follows, the structure of the project and the method of use will be specified.
 
-This project consists of a HTML page where all the code developed by the developer should be written, and five modules: [`Standard.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Standard.js-module), `Visualization.js`, `Nodes.js`, `Links.js`,` Algorithms.js`.
+This project consists of a HTML page where all the code developed by the developer should be written, and five modules: [`Standard.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Standard.js-module), [`Visualization.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Visualization.js-module), [`Nodes.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Nodes.js-module), [`Links.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Links.js-module), [`Algorithms.js`](https://github.com/zarko-ned/graph-visualization-JS/wiki/Algorithms.js).
  
