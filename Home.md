@@ -1,1 +1,2 @@
-Welcome to the graph-visualization-JS wiki!
+Welcome to  the graph-visualization-JS wiki!- the open-source, interface platform.
+
