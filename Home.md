@@ -5,3 +5,5 @@ The repository is intended for anyone who wants to create graphs and networks us
 In this wiki documentation you can find all the necessary literature regarding the graphs and functions of this library.
 The documentation will be constantly changed and updated as this project changes.
 
+# Interface convenience
+
