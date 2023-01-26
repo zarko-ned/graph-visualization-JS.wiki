@@ -30,3 +30,5 @@ If not, the function creates a new object newNode with id, name and size propert
 Finally, the new node object is added to the `graph.nodes` array using the `push()` method.
 
 This function can be used to add multiple nodes to a graph, as long as each node has a unique ID. It is important to note that the function doesn't check if the size is a number, it just assigns whatever value is passed to the size parameter to the size property of the node.
+
+# Adding link to graph
