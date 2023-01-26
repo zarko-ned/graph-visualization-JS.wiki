@@ -32,3 +32,19 @@ Finally, the new node object is added to the `graph.nodes` array using the `push
 This function can be used to add multiple nodes to a graph, as long as each node has a unique ID. It is important to note that the function doesn't check if the size is a number, it just assigns whatever value is passed to the size parameter to the size property of the node.
 
 # Adding link to graph
+The `addLink()` function is used to add a new edge (or link) to an existing graph. The function takes five parameters:
+
+* `graph`: The graph object to which the new edge will be added. This should be the object returned by the `createGraph()` function or a similar function.
+* `source`: The source node for the new edge. This can be the name or id of the source node, depending on the value of the `byNodeId` parameter.
+* `target`: The target node for the new edge. This can be the name or id of the target node, depending on the value of the `byNodeId` parameter.
+* `weight`: The weight of the edge, this is an optional parameter with default value 1.
+* `byNodeI`d: A boolean value that determines whether the `source` and `target` parameters should be interpreted as node IDs (if true) or node names (if false). This is an optional parameter with default value false.
+The function starts by checking if the edge weight is less than 1, if so it will throw an error with a message.
+
+Then it uses the `find()` method to find the source and target nodes in the `graph.nodes` array. If the `byNodeId` parameter is true, it looks for nodes with the matching `id` property; if it's false, it looks for nodes with the matching `name` property. If the `source` or `target` node is not found or the source or target node has multiple nodes with the same name, it throws an error with a message.
+
+Once the source and target nodes have been found, the function creates a new object newLink with source, target and weight properties. The source and target properties are assigned the sourceNode and targetNode respectively. Finally, the new edge object is added to the `graph.linksarray using thepush()` method.
+
+This function can be used to add multiple edges to a graph, as long as each edge has a unique combination of source and target nodes. The function is designed to be flexible and can take both node names and node ids as the source and target parameters. It also allows the user to specify the weight of the edge.
+
+It is important to note that the function does not check if the source and target nodes are already connected by an edge. It just adds the new edge, which could lead to multiple edges between the same source and target nodes if not handled properly.
