@@ -1,4 +1,4 @@
-D3.js, or D3 (Data-Driven Documents), is a JavaScript library for creating interactive data visualizations in web browsers. One of the key features of D3 is its ability to create complex, dynamic and highly customizable [network graphs](https://github.com/zarko-ned/graph-visualization-JS/wiki/What-is-a-graph-(network)%3F).
+D3.js, or D3 (Data-Driven Documents), is a **JavaScript library** for creating interactive **data visualizations in web browsers**. One of the key features of D3 is its ability to create complex, dynamic and highly customizable [network graphs](https://github.com/zarko-ned/graph-visualization-JS/wiki/What-is-a-graph-(network)%3F).
 
 Network graphs are a type of graph that displays nodes (representing entities) and edges (representing connections between entities) in a visual layout. D3's powerful data binding and manipulation capabilities allow developers to bind data to the elements of a network graph, and then manipulate the graph in real-time based on changes in the data.
 
