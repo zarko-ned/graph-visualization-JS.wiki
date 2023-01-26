@@ -1,1 +1,1 @@
-Simple text
+As it was already written in the text about [D3.js library](https://github.com/zarko-ned/graph-visualization-JS/wiki/About-D3.js) Data visualization is the process of transforming data into graphical or visual representations, such as charts, graphs, and maps. The goal of data visualization is to make it easy for people to understand complex data by providing a clear and concise way to view it.
