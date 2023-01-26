@@ -66,3 +66,14 @@ The function returns the length of the `links` array of the given graph object. 
 This function can be used to quickly check how many edges are in a given graph, without having to manually count the number of edges or iterate over the array. It can be useful when working with large graphs or when it is necessary to check the size of the graph at different stages of a program.
 
 It is a simple and efficient way to return the number of links in a graph. It does not require any additional parameters and can be used in any point of the program where the number of edges is needed.
+
+# Creating the copy of a graph
+The `copyGraph()` function is a utility function that takes a single parameter `graph`, which is the graph object to be copied.
+
+The function creates a new object `copy` to hold the copied properties of the input graph. It then uses a nested function `copyProperties(obj, copy)` to recursively copy the properties of the graph object.
+
+The `copyProperties()` function iterates over each property of the input object `obj` using a `for...in loop`. For each property, it checks if the property is an object. If it is, it creates a new object for the property, and recursively calls the `copyProperties()` function to copy the properties of the object. If the property is not an object, it simply copies the property.
+
+This function creates a deep copy of the input graph object, which means that the new object is completely independent of the original object and any changes made to the new object will not affect the original object.
+
+It is a useful function when we need to keep a copy of graph and make some changes to it without changing the original graph.
