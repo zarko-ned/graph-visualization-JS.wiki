@@ -11,3 +11,22 @@ Once the object is created, the `Object.seal()` method is called on it. This met
 Once the object is sealed, the function returns it. This returned object can be used to add vertices, edges, and other properties to the graph as needed.
 
 The `createGraph()` function can be used as a starting point for building more complex graph data structures, or for creating multiple instances of a graph.
+
+# Adding node to graph
+The `addNode()` function is used to add a new node (or vertex) to an existing graph. The function takes four parameters:
+
+* `graph`: The graph object to which the new node will be added. This should be the object returned by the createGraph() function or a similar function.
+* `nodeName`: A string representing the name of the new node.
+* `nodeId`: A unique identifier for the new node. If this parameter is not provided, the function will automatically assign an ID to the node by taking the maximum existing ID + 1.
+* `size`: The size of the node, this is an optional parameter with default value 3.
+
+The function starts by creating a new variable `newNode` which will hold the properties of the new node.
+
+If the `nodeId` parameter is `undefined`, the function will assign an ID to the node by taking the maximum existing ID + 1. In this case a new object `newNode` is created with `id`, `name` and `size` properties.
+
+If the `nodeId` parameter is provided, the function will check if a node with the same ID already exists in the `graph.nodes` array. If it does, the function throws an error with a message.
+If not, the function creates a new object newNode with id, name and size properties.
+
+Finally, the new node object is added to the `graph.nodes` array using the `push()` method.
+
+This function can be used to add multiple nodes to a graph, as long as each node has a unique ID. It is important to note that the function doesn't check if the size is a number, it just assigns whatever value is passed to the size parameter to the size property of the node.
