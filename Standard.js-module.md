@@ -43,7 +43,7 @@ The function starts by checking if the edge weight is less than 1, if so it will
 
 Then it uses the `find()` method to find the source and target nodes in the `graph.nodes` array. If the `byNodeId` parameter is true, it looks for nodes with the matching `id` property; if it's false, it looks for nodes with the matching `name` property. If the `source` or `target` node is not found or the source or target node has multiple nodes with the same name, it throws an error with a message.
 
-Once the source and target nodes have been found, the function creates a new object newLink with source, target and weight properties. The source and target properties are assigned the sourceNode and targetNode respectively. Finally, the new edge object is added to the `graph.linksarray using thepush()` method.
+Once the source and target nodes have been found, the function creates a new object `newLink` with `source`, `target` and `weight` properties. The source and target properties are assigned the `sourceNode` and `targetNode `respectively. Finally, the new edge object is added to the `graph.links` array using the `push()` method.
 
 This function can be used to add multiple edges to a graph, as long as each edge has a unique combination of source and target nodes. The function is designed to be flexible and can take both node names and node ids as the source and target parameters. It also allows the user to specify the weight of the edge.
 
