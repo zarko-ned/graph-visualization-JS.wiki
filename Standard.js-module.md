@@ -49,7 +49,7 @@ This function can be used to add multiple edges to a graph, as long as each edge
 
 It is important to note that the function does not check if the source and target nodes are already connected by an edge. It just adds the new edge, which could lead to multiple edges between the same source and target nodes if not handled properly.
 
-# The number of nodes
+# The number of nodes in a graph
 The `numberOfNodes()` function is a simple utility function that takes a single parameter graph, which is the graph object for which the number of nodes is to be calculated.
 
 The function returns the length of the `nodes` array of the given graph object. Since the `nodes` array contains all the nodes in the graph, the length of this array represents the number of nodes in the graph.
@@ -57,3 +57,12 @@ The function returns the length of the `nodes` array of the given graph object. 
 This function can be used to quickly check how many nodes are in a given graph, without having to manually count the number of nodes or iterate over the array. It can be useful when working with large graphs or when it is necessary to check the size of the graph at different stages of a program.
 
 It is a simple and efficient way to return the number of nodes in a graph. It does not require any additional parameters and can be used in any point of the program where the number of nodes is needed.
+
+# The number of the links in a graph
+The `numberOfLinks()` function is a simple utility function that takes a single parameter `graph`, which is the graph object for which the number of edges (or links) is to be calculated.
+
+The function returns the length of the `links` array of the given graph object. Since the `links` array contains all the edges in the graph, the length of this array represents the number of edges in the graph.
+
+This function can be used to quickly check how many edges are in a given graph, without having to manually count the number of edges or iterate over the array. It can be useful when working with large graphs or when it is necessary to check the size of the graph at different stages of a program.
+
+It is a simple and efficient way to return the number of links in a graph. It does not require any additional parameters and can be used in any point of the program where the number of edges is needed.
