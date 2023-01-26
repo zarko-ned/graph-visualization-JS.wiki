@@ -1,2 +1,2 @@
 # About module
-This javascript module contains fundamental functions that represent and manipulate a graph.
+This javascript module contains fundamental functions that represent and manipulate a graph. Using this module, it is possible to easily create a graph, and add nodes and branches to it.
