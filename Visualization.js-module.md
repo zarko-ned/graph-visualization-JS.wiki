@@ -73,4 +73,5 @@ It also appends a circle element and a text element to the group elements. The t
 The drag functions `dragstarted(d)`, `dragged(d)`, and `dragended(d)` are called by the drag behavior and are used to update the position of the node as it is being dragged.
 
 **How to use (with examples):**
+
 `const node = showNodeName(graph);`
