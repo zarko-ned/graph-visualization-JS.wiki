@@ -12,6 +12,10 @@ Once the object is sealed, the function returns it. This returned object can be 
 
 The `createGraph()` function can be used as a starting point for building more complex graph data structures, or for creating multiple instances of a graph.
 
+**Example:**
+
+`const myGraph = createGraph();`
+
 # Adding node to graph
 The `addNode()` function is used to add a new node (or vertex) to an existing graph. The function takes four parameters:
 
@@ -30,6 +34,22 @@ If not, the function creates a new object newNode with id, name and size propert
 Finally, the new node object is added to the `graph.nodes` array using the `push()` method.
 
 This function can be used to add multiple nodes to a graph, as long as each node has a unique ID. It is important to note that the function doesn't check if the size is a number, it just assigns whatever value is passed to the size parameter to the size property of the node.
+
+**Example:**
+
+`const myGraph = createGraph();`
+
+`// Add a node to the graph with the name "Node 1" and ID 1`
+
+`addNode(myGraph, "Node 1", 1);`
+
+`// Add a node to the graph with the name "Node 2" and ID 2`
+
+`addNode(myGraph, "Node 2", 2);`
+
+`// Add a node to the graph with the name "Node 3" and no specified ID`
+
+`addNode(myGraph, "Node 3");`
 
 # Adding link to graph
 The `addLink()` function is used to add a new edge (or link) to an existing graph. The function takes five parameters:
