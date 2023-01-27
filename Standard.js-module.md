@@ -161,3 +161,23 @@ The `copyProperties()` function iterates over each property of the input object 
 This function creates a deep copy of the input graph object, which means that the new object is completely independent of the original object and any changes made to the new object will not affect the original object.
 
 It is a useful function when we need to keep a copy of graph and make some changes to it without changing the original graph.
+
+**Example:**
+
+`let originalGraph = createGraph();`
+
+`addNode(originalGraph, 'A', 1);`
+
+`addNode(originalGraph, 'B', 2);`
+
+`addLink(originalGraph, 1, 2);`
+
+`let copiedGraph = copyGraph(originalGraph);`
+
+`addNode(originalGraph, 'C');`
+
+`console.log(numberOfNodes(copiedGraph)); // Output: 2`
+
+`console.log(numberOfLinks(copiedGraph)); // Output: 1`
+
+`console.log(numberOfNodes(originalGraph)); // Output: 3`
