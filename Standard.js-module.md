@@ -102,6 +102,22 @@ This function can be used to quickly check how many nodes are in a given graph, 
 
 It is a simple and efficient way to return the number of nodes in a graph. It does not require any additional parameters and can be used in any point of the program where the number of nodes is needed.
 
+**Example:**
+
+`const myGraph = createGraph();`
+
+`// Add some nodes to the graph`
+
+`addNode(myGraph, "Node 1", 1);`
+
+`addNode(myGraph, "Node 2", 2);`
+
+`addNode(myGraph, "Node 3", 3);`
+
+`// Print the number of nodes in the graph`
+
+`console.log(numberOfNodes(myGraph)); // Output: 3`
+
 # The number of the links in a graph
 The `numberOfLinks()` function is a simple utility function that takes a single parameter `graph`, which is the graph object for which the number of edges (or links) is to be calculated.
 
@@ -110,6 +126,30 @@ The function returns the length of the `links` array of the given graph object. 
 This function can be used to quickly check how many edges are in a given graph, without having to manually count the number of edges or iterate over the array. It can be useful when working with large graphs or when it is necessary to check the size of the graph at different stages of a program.
 
 It is a simple and efficient way to return the number of links in a graph. It does not require any additional parameters and can be used in any point of the program where the number of edges is needed.
+
+**Example:**
+
+`const myGraph = createGraph();`
+
+`// Add some nodes to the graph`
+
+`addNode(myGraph, "Node 1", 1);`
+
+`addNode(myGraph, "Node 2", 2);`
+
+`addNode(myGraph, "Node 3", 3);`
+
+`// Add some links to the graph`
+
+`addLink(myGraph, "Node 1", "Node 2", 3, false);`
+
+`addLink(myGraph, "Node 2", "Node 3", 4, false);`
+
+`addLink(myGraph, "Node 3", "Node 1", 5, false);`
+
+`// Print the number of links in the graph`
+
+`console.log(numberOfLinks(myGraph)); // Output: 3`
 
 # Creating the copy of a graph
 The `copyGraph()` function is a utility function that takes a single parameter `graph`, which is the graph object to be copied.
