@@ -21,3 +21,17 @@ Finally, the function returns the simulation object, which can be used to start 
 
 # Simulation link in a graph
 The function, called `simulationLink`, takes in a graph object and two optional parameters, a CSS color and a line width. The function appends a `g` element to the SVG, with a class of "links", and then binds data from the graph's links array to the line elements. It then enters the line elements and appends them to the SVG, setting the stroke color to the CSS color passed in or, if none was passed, the default color of orange. The line width is set by either the value passed in as the `lineWidth` parameter or, if none was passed, by the value returned from calling the `getLineWidth` function. The `getLineWidth` function takes in the weight of a link and returns a value for the width based on a range of values for the weight. The line elements also have an "arrow" marker added to the end of them. The function returns the line elements.
+
+**How to use (with examples):**
+
+`const graph = createGraph();`
+
+`const svg = d3.select("#mySvg");`
+
+`//Simulate link with blue color and link width 5`
+
+`const line = simulationLink(graph, 'blue', 5);`
+
+`//Simulate link with default orange color and link width 10`
+
+`const line = simulationLink(graph, 10);`
