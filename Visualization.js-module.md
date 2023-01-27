@@ -13,7 +13,8 @@ It also updates the position of the text associated with each node by updating t
 
 Finally, the function returns the simulation object, which can be used to start and stop the simulation and to update the properties of the forces.
 
-**Example:**
+**How to use:**
 
-const graph = createGraph();`
+`const graph = createGraph();`
+
 `const simulation = forceSimulation(graph);`
