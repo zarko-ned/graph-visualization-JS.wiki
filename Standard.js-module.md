@@ -69,6 +69,30 @@ This function can be used to add multiple edges to a graph, as long as each edge
 
 It is important to note that the function does not check if the source and target nodes are already connected by an edge. It just adds the new edge, which could lead to multiple edges between the same source and target nodes if not handled properly.
 
+**Example:**
+
+`const myGraph = createGraph();`
+
+`// Add some nodes to the graph`
+
+`addNode(myGraph, "Node 1", 1);`
+
+`addNode(myGraph, "Node 2", 2);`
+
+`addNode(myGraph, "Node 3", 3);`
+
+`// Add a link between Node 1 and Node 2 with a weight of 2`
+
+`addLink(myGraph, 1, 2, 2, true);`
+
+`// Add a link between Node 2 and Node 3 with a weight of 3`
+
+`addLink(myGraph, "Node 2", "Node 3", 3);`
+
+`// Add a link between Node 2 and Node 3 with default weight of 1`
+
+`addLink(myGraph, "Node 2", "Node 3";`
+
 # The number of nodes in a graph
 The `numberOfNodes()` function is a simple utility function that takes a single parameter graph, which is the graph object for which the number of nodes is to be calculated.
 
