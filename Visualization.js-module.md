@@ -28,13 +28,13 @@ The function, called `simulationLink`, takes in a graph object and two optional 
 
 `const svg = d3.select("#mySvg");`
 
-`//Simulate link with blue color and link width 5`
+`//Simulate a links with blue color and link width 5`
 
 `const a line = simulationLink(graph, 'blue', 5);`
 
-`//Simulate link with default orange color and link width 10`
+`//Simulate a links with default orange color and link width 10`
 
-`const a line = simulationLink(graph, 10);`
+`const line = simulationLink(graph, 10);`
 
 # Simulation a node in a graph
 
@@ -54,9 +54,9 @@ The function returns the node group element, which can be used to further manipu
 
 `const svg = d3.select("#mySvg");`
 
-`const line = simulationLink(graph, 10);
+`const line = simulationLink(graph, 10);`
 
-//Simulate a nodes with a blue color
+`//Simulate a nodes with a blue color`
 
 `const node = simulationNode(graph, 'blue');`
 
