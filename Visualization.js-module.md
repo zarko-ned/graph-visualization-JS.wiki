@@ -54,8 +54,6 @@ The function returns the node group element, which can be used to further manipu
 
 `const svg = d3.select("#mySvg");`
 
-`const line = simulationLink(graph, 10);`
-
 `//Simulate a nodes with a blue color`
 
 `const node = simulationNode(graph, 'blue');`
@@ -73,3 +71,6 @@ The function then calls the D3 drag behavior on these new elements, with three e
 It also appends a circle element and a text element to the group elements. The text element displays the name of the node and the circle element is used to show the node.
 
 The drag functions `dragstarted(d)`, `dragged(d)`, and `dragended(d)` are called by the drag behavior and are used to update the position of the node as it is being dragged.
+
+**How to use (with examples):**
+`const node = showNodeName(graph);`
