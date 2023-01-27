@@ -28,11 +28,11 @@ The function, called `simulationLink`, takes in a graph object and two optional 
 
 `const svg = d3.select("#mySvg");`
 
-`//Simulate a links with blue color and link width 5`
+`// Simulate a links with blue color and link width 5`
 
 `const a line = simulationLink(graph, 'blue', 5);`
 
-`//Simulate a links with default orange color and link width 10`
+`// Simulate a links with default orange color and link width 10`
 
 `const line = simulationLink(graph, 10);`
 
@@ -54,11 +54,11 @@ The function returns the node group element, which can be used to further manipu
 
 `const svg = d3.select("#mySvg");`
 
-`//Simulate a nodes with a blue color`
+`// Simulate a nodes with a blue color`
 
 `const node = simulationNode(graph, 'blue');`
 
-`//Simulate a nodes with default red color`
+`// Simulate a nodes with default red color`
 
 `const node = simulationNode(graph);`
 
@@ -81,7 +81,7 @@ The function `changeNodesSize(graph, size)` is used to update the size of all no
 
 **Example:**
 
-`//This will change all the node size on the graph to 40`
+`// This will change all the node size on the graph to 40`
 
 `changeNodesSize(graph, 40);`
 
@@ -97,6 +97,6 @@ The function first checks whether it should search for the node by ID or by name
 
 **Example**
 
-`//This will change the size of the node with name "Node 2" to 20`
+`// This will change the size of the node with name "Node 2" to 20`
 
 `changeNodeSize(graph, "Node 2", 20)`
