@@ -63,3 +63,13 @@ The function returns the node group element, which can be used to further manipu
 `//Simulate a nodes with default red color`
 
 `const node = simulationNode(graph);`
+
+# Show nodes names
+
+The function `showNodeName(graph)` is responsible for displaying the name of the nodes in a force-directed graph. The function takes in the graph data and appends group elements to the SVG. Then, it selects all existing node elements, binds the data and creates new elements for each node in the data.
+
+The function then calls the D3 drag behavior on these new elements, with three event listeners: "start", "drag" and "end". The start listener sets the target alpha for the simulation and restarts it, as well as sets the fixed x and y positions for the node. The drag listener updates the fixed x and y positions of the node as it is being dragged. And the end listener sets the target alpha back to 0 and sets the fixed x and y positions to null.
+
+It also appends a circle element and a text element to the group elements. The text element displays the name of the node and the circle element is used to show the node.
+
+The drag functions `dragstarted(d)`, `dragged(d)`, and `dragended(d)` are called by the drag behavior and are used to update the position of the node as it is being dragged.
