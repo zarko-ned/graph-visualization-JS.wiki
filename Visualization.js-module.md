@@ -47,3 +47,19 @@ The function starts by creating a new group element in the SVG and binding the d
 The function also calls the d3 drag behavior, which allows the user to drag the nodes around in the SVG. The behavior is applied to the circle element, and three drag events are defined: "start", "drag", and "end". These events can be used to perform actions when the user starts dragging a node, while dragging a node, or after dragging a node.
 
 The function returns the node group element, which can be used to further manipulate or style the nodes in the graph.
+
+**How to use (with examples):**
+
+`const graph = createGraph();`
+
+`const svg = d3.select("#mySvg");`
+
+`const line = simulationLink(graph, 10);
+
+//Simulate a nodes with a blue color
+
+`const node = simulationNode(graph, 'blue');`
+
+//Simulate a nodes with default red color
+
+`const node = simulationNode(graph);`
