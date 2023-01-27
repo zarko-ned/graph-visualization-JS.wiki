@@ -94,3 +94,9 @@ This function, `changeNodeSize`, is used to change the size of a specific node i
 * `byNodeId`: (optional) A boolean flag that indicates whether the `nodeName` argument is the name of the node or its ID. If set to true, the function will search for the node by ID, otherwise it will search by name.
 
 The function first checks whether it should search for the node by ID or by name based on the value of the `byNodeId` argument. If the node is found, the function updates the size property of the node with the new size. If the node is not found, the function throws an error indicating the node was not found.
+
+**Example**
+
+`//This will change the size of the node with name "Node 2" to 20`
+
+`changeNodeSize(graph, "Node 2", 20)`
