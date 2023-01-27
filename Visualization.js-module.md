@@ -75,3 +75,6 @@ The drag functions `dragstarted(d)`, `dragged(d)`, and `dragended(d)` are called
 **How to use (with examples):**
 
 `const node = showNodeName(graph);`
+
+# Change size to all nodes of graph
+The function `changeNodesSize(graph, size`) is used to update the size of all nodes in a given graph. The function takes in two arguments, the first being the 'graph' object, which contains the nodes whose size needs to be updated. The second argument is 'size', which is a number that represents the new size of the nodes. The function iterates over **all the nodes** in the graph and updates their size to the value of the 'size' argument. This function can be useful for visualizing the graph with different node sizes based on certain criteria.
