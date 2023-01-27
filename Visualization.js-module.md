@@ -60,6 +60,6 @@ The function returns the node group element, which can be used to further manipu
 
 `const node = simulationNode(graph, 'blue');`
 
-//Simulate a nodes with default red color
+`//Simulate a nodes with default red color`
 
 `const node = simulationNode(graph);`
