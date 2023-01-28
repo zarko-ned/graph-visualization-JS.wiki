@@ -123,3 +123,19 @@ Next, it selects the appropriate SVG element(s) that correspond to the node, and
 `//Change the color of a node with the ID 9 in the graph object to blue`
 
 `changeNodeColor(graph, 9, 'blue');`
+
+# Change the color of a specific node in a graph for a time
+The function `changeNodeColorTime `takes in five parameters:
+
+
+* `graph`: an object that represents the graph data
+* `nodeNameOrId`: a string that represents the name or ID of the node that needs to have its color changed
+* `cssColor`: a string that represents the new color in CSS format (e.g. "red", "#ff0000", "rgb(255, 0, 0)")
+* `miliseconds`: an integer that represents the time in miliseconds that the node should remain the new color before reverting back to its original color
+* `byNodeId`: a boolean value that indicates whether the `nodeNameOrId` parameter represents the node's ID (`true`) or name (`false`). Default value is `false`.
+The function starts by searching the `graph.nodes` array for a node that matches the `nodeNameOrId` parameter, based on whether `byNodeId` is `true` or `false`. If a matching node is not found, the function throws an error.
+
+Next, it records the original color of the node using `svg.selectAll(".nodes").selectAll("circle").filter(d => d[byNodeId ? 'id' : 'name'] == nodeNameOrId).attr("fill")`. Then it selects the appropriate SVG element(s) that correspond to the node, and sets the "fill" attribute to the new color specified by the `cssColor `parameter.
+
+Then, it schedules a new function using `setTimeout `to change the color back to the original color after `miliseconds `has passed.
+
