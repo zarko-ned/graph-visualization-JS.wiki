@@ -142,3 +142,29 @@ Then, it schedules a new function using `setTimeout `to change the color back to
 **Example:**
 
 `changeNodeColorTime(graph, "Node A", "red",3000);`
+
+# Converting undirected graph to directed
+The `directedGraph` function is used to create a directed graph (a graph in which edges have a direction) in an SVG (Scalable Vector Graphics) element. The function takes in one parameter, `svg`, which is the SVG element in which the graph will be rendered.
+
+The function starts by appending a 'defs' element to the SVG element. A 'defs' element is used to define reusable elements that can be used later in the SVG.
+
+Then, it appends a 'marker' element to the 'defs' element. This 'marker' element is used to create the arrowhead that will be used to indicate the direction of the edges in the graph.
+
+The 'marker' element is given several attributes to set its appearance and behavior. These include:
+
+* `id`: a unique identifier for the marker, used to reference it later
+* `markerWidth `and markerHeight: the width and height of the marker
+* `refX `and `refY`: the coordinates of the point on the marker that will be aligned with the endpoint of the edge
+* `orient`: the orientation of the marker
+* `markerUnits`: the units used to specify the marker's width and height
+Finally, a 'path' element is appended to the marker. This 'path' element defines the shape of the arrowhead using the 'd' attribute. The 'fill' attribute is used to set the color of the arrowhead.
+
+**How to use (with examples)**
+
+`//First define SVG element
+
+`<svg width="960" height="600"></svg>`
+
+`svg = d3.select("svg");`
+
+`directedGraph(svg);`
