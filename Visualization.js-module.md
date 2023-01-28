@@ -1,7 +1,7 @@
 As it was already written in the text about [D3.js library](https://github.com/zarko-ned/graph-visualization-JS/wiki/About-D3.js) Data visualization is the process of transforming data into graphical or visual representations, such as charts, graphs, and maps. The goal of data visualization is to make it easy for people to understand complex data by providing a clear and concise way to view it.
 
 # Force simulation graph
-The function `forceSimulation(graph)` is used to create a force simulation of a graph using the d3.js library. The function takes in a `graph` object, which should contain two properties: `nodes` and `links`. The nodes property should be an array of objects representing the nodes in the graph, while the `links` property should be an array of objects representing the links between the nodes.
+The function `forceSimulation()` is used to create a force simulation of a graph using the d3.js library. The function takes in a `graph` object and `linkLength`. Graph contains two properties: `nodes` and `links`. The nodes property should be an array of objects representing the nodes in the graph, while the `links` property should be an array of objects representing the links between the nodes. Integer value `linkLength` defines the length of the links, but default value is 50.
 
 The function first creates two forces, a `forceLink` and a `forceManyBody`, using the `d3.forceLink()` and `d3.forceManyBody()` methods respectively. The `forceLink` is used to create a force that links the nodes in the graph based on their connections, while the `forceManyBody` is used to create a force that pushes or pulls the nodes based on the strength of the charge.
 
