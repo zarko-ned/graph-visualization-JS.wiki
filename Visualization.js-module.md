@@ -102,3 +102,14 @@ The function first checks whether it should search for the node by ID or by name
 `// This will change the size of the node with name "Node 2" to 20`
 
 `changeNodeSize(graph, "Node 2", 20)`
+
+# Change the color of a specific node in a graph
+The function `changeNodeColor()` takes in four parameters:
+
+* `graph`: an object that represents the graph data
+* `nodeNameOrId`: a string that represents the name or ID of the node that needs to have its color changed
+* `cssColor`: a string that represents the new color in CSS format (e.g. "red", "#ff0000", "rgb(255, 0, 0)")
+* `byNodeId`: a boolean value that indicates whether the nodeNameOrId parameter represents the node's ID (`true`) or name (`false`). Default value is false.
+The function starts by searching the `graph.nodes` array for a node that matches the `nodeNameOrId` parameter, based on whether `byNodeId` is `true `or `false`. If a matching node is not found, the function throws an error.
+
+Next, it selects the appropriate SVG element(s) that correspond to the node, and sets the "fill" attribute to the new color specified by the `cssColor `parameter. Finally, it updates the node's `color `property to the new color.
