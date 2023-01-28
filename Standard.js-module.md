@@ -210,6 +210,6 @@ The function does not return any value. It modifies the graph object passed as a
 
 `deleteNode(myGraph, "Node 1");`
 
-`// Remove a node to the graph with the ID 2
+`// Remove a node to the graph with the ID 2`
 
 `deleteNode(myGraph, 2 true);`
