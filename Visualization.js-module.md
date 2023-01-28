@@ -139,3 +139,6 @@ Next, it records the original color of the node using `svg.selectAll(".nodes").s
 
 Then, it schedules a new function using `setTimeout `to change the color back to the original color after `miliseconds `has passed.
 
+**Example:**
+
+`changeNodeColorTime(graph, "Node A", "red",3000);`
