@@ -1,4 +1,6 @@
+# About module
 As it was already written in the text about [D3.js library](https://github.com/zarko-ned/graph-visualization-JS/wiki/About-D3.js) Data visualization is the process of transforming data into graphical or visual representations, such as charts, graphs, and maps. The goal of data visualization is to make it easy for people to understand complex data by providing a clear and concise way to view it.
+This module actually visualizes the graph, and all its components. Graph, node and link visualization is separated for better manipulation.
 
 # Force simulation graph
 The function `forceSimulation()` is used to create a force simulation of a graph using the d3.js library. The function takes in a `graph` object and `linkLength`. Graph contains two properties: `nodes` and `links`. The nodes property should be an array of objects representing the nodes in the graph, while the `links` property should be an array of objects representing the links between the nodes. Integer value `linkLength` defines the length of the links, but default value is 50.
