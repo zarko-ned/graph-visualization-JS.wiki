@@ -11,6 +11,8 @@ The simulation object has a tick event that updates the positions of the links a
 
 It also updates the position of the text associated with each node by updating the `x`, `y` attributes of the text element.
 
+Also, this function gives all nodes a default color as a node property.
+
 Finally, the function returns the simulation object, which can be used to start and stop the simulation and to update the properties of the forces.
 
 **How to use:**
