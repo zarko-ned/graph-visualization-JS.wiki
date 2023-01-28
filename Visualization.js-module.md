@@ -168,3 +168,10 @@ Finally, a 'path' element is appended to the marker. This 'path' element defines
 `svg = d3.select("svg");`
 
 `directedGraph(svg);`
+
+# Get data about node by clicking it
+
+The `clickedNode` function is a simple function that is intended to be used as an event handler for click events on nodes in a graph.
+It takes one parameter, data, which is an object that holds the data of the node that was clicked.
+
+It uses the `alert()` function to display a message box containing the name and ID of the clicked node
