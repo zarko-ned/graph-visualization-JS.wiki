@@ -113,3 +113,13 @@ The function `changeNodeColor()` takes in four parameters:
 The function starts by searching the `graph.nodes` array for a node that matches the `nodeNameOrId` parameter, based on whether `byNodeId` is `true `or `false`. If a matching node is not found, the function throws an error.
 
 Next, it selects the appropriate SVG element(s) that correspond to the node, and sets the "fill" attribute to the new color specified by the `cssColor `parameter. Finally, it updates the node's `color `property to the new color.
+
+**How to use (with examples)**
+
+`//Change the color of a node with the name "Node A" in the graph object to red`
+
+`changeNodeColor(graph, 'Node A', 'red');`
+
+`//Change the color of a node with the ID 9 in the graph object to blue`
+
+`changeNodeColor(graph, 9, 'blue');`
