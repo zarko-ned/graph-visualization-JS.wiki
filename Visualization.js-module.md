@@ -161,7 +161,7 @@ Finally, a 'path' element is appended to the marker. This 'path' element defines
 
 **How to use (with examples)**
 
-`//First define SVG element
+`//First define SVG element`
 
 `<svg width="960" height="600"></svg>`
 
