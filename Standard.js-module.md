@@ -193,3 +193,23 @@ Then it will find the index of the node in the graph and then it will splice the
 Finally it will filter the links in the graph to remove any links that were connected to the deleted node.
 
 The function does not return any value. It modifies the graph object passed as an argument by removing the specified node and its associated links.
+
+**Example:**
+
+`const myGraph = createGraph();`
+
+`// Add a node to the graph with the name "Node 1" and ID 1`
+
+`addNode(myGraph, "Node 1", 1);`
+
+`// Add a node to the graph with the name "Node 2" and ID 2`
+
+`addNode(myGraph, "Node 2", 2);`
+
+`// Remove a node to the graph with the name "Node 1"
+
+`deleteNode(myGraph, "Node 1");`
+
+`// Remove a node to the graph with the ID 2
+
+`deleteNode(myGraph, 2 true);`
