@@ -213,3 +213,19 @@ The function does not return any value. It modifies the graph object passed as a
 `// Remove a node to the graph with the ID 2`
 
 `deleteNode(myGraph, 2 true);`
+
+# Deleting a link from a graph
+The `deleteLink()` function is for deleting a link from a graph. The function accepts two parameters:
+
+* `graph`: The graph object which you want to delete the link from.
+* `link`: The link object to be deleted from the graph.
+The function first finds the index of the link in the graph's links array.
+Then it will splice the link from the graph's links array.
+
+The function does not return any value. It modifies the graph object passed as an argument by removing the specified link.
+
+**Example:**
+
+`const someLink = findLink(graph, 'A', 'B');`
+
+`deleteLink(graph, someLink);`
