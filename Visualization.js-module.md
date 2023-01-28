@@ -175,3 +175,6 @@ The `clickedNode` function is a simple function that is intended to be used as a
 It takes one parameter, data, which is an object that holds the data of the node that was clicked.
 
 It uses the `alert()` function to display a message box containing the name and ID of the clicked node
+
+# ❗ ATTENTION ❗
+It is recommended to use all functions from this module at the end, and after calling functions: `forceSimulation`, `simulationLink` and `simulationNode`!
