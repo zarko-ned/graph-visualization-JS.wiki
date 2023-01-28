@@ -181,3 +181,15 @@ It is a useful function when we need to keep a copy of graph and make some chang
 `console.log(numberOfLinks(copiedGraph)); // Output: 1`
 
 `console.log(numberOfNodes(originalGraph)); // Output: 3`
+
+# Deleting a node from a graph
+The `deleteNode()` function is for delete a node from a graph. The function accepts three parameters:
+
+* `graph`: The graph object which you want to delete the node from.
+* `nodeName`: The name of the node to be deleted.
+* `byNodeId`: An optional parameter which defaults to `false`. When `true`, `nodeName` is interpreted as the ID of the node to be deleted. When `false`, `nodeName `is interpreted as the name of the node to be deleted.
+The function first checks if the node to be deleted exists in the graph by its name or id based on the provided parameter, If not it will throw an error.
+Then it will find the index of the node in the graph and then it will splice the node from the graph's node array.
+Finally it will filter the links in the graph to remove any links that were connected to the deleted node.
+
+The function does not return any value. It modifies the graph object passed as an argument by removing the specified node and its associated links.
