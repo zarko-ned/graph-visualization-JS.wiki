@@ -1,8 +1,7 @@
 # About module
 This module contains all the necessary functions related to one node in the graph.
 
-# Getting node by Node ID
-
+# Getting a node by node ID
 The `getNodeById` function is a utility function for retrieving a node from a graph object, based on its `id`. The function takes two arguments as input: `graph` object and `id`. It searches the `nodes` array of the `graph` object for a node with a matching `id` property, and returns that node.
 
 If a node with the specified id is not found in the graph, the function throws an error with the message.
@@ -12,3 +11,29 @@ The `getNodeById` function can be used to retrieve a specific node from a graph,
 **Example:**
 
 `cont someNode = getNodeById(graph, 2);`
+
+# Getting a node or list of nodes by node name
+The `getNodesByName` function is a utility function for retrieving nodes from a `graph` object, based on their `name` property. The function takes two arguments as input: `graph` and `name`. It filters the `nodes` array of the `graph` object for nodes with a matching `name` property, and returns the found nodes.
+
+If no nodes with the specified `name` are found in the graph, the function throws an error with the message.
+
+If only one node with the specified `name` is found, the function returns that single node. If multiple nodes with the specified `name` are found, the function returns an array of all those nodes.
+
+The `getNodesByName` function can be used to retrieve one or multiple nodes from a graph, based on their `name` property, making it easier to access their properties and manipulate them as needed.
+
+**Example:**
+
+`addNode(graph, 'A', 0);`
+
+`addNode(graph, 'A', 1);`
+
+`addNode(graph, 'B');`
+
+`const x = getNodesByName(graph, 'A');`
+
+`const y = getNodesByName(graph, 'B');`
+
+`console.log(x instaceof Array); //Output: true`
+
+`console.log(y instaceof Array); //Output: false`
+
