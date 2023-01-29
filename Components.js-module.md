@@ -24,4 +24,15 @@ The `visited` object keeps track of which nodes have been visited, and the `dfs`
 
 `addLink(graph, 'Node A', 'Node C');`
 
-`console.log(connectedComponents(graph)); //Output: Array of length 2`
+`console.log(connectedComponents(graph)); //Output: Two arrays. Array 1: ['Node A', 'Node B', 'Node C'], Array 2: ['Node 2']`
+
+# Get number `numberOfConnectedComponents` of connected components in graph
+The  calculates the number of connected components in a given graph. The input `graph` is an object that contains nodes and links, which are used to form an adjacency list representation of the graph.
+
+The function starts by initializing an adjacency list `adjList` to store the graph structure, as well as a `visited` object to keep track of the nodes that have already been processed.
+
+The main logic of the function is performed in a loop that iterates over all nodes in the graph. For each node, if it has not been visited yet, the function increments the `componentCount` and performs a depth-first search (DFS) starting from the current node.
+
+The DFS function is implemented as a separate function `dfs`, which takes a node as its argument and visits all its neighbors by recursively calling `dfs` on each unvisited neighbor.
+
+Finally, the function returns the number of connected components, which is stored in the `componentCount` variable
