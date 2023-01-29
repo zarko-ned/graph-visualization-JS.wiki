@@ -51,6 +51,8 @@ This function can be used to add multiple nodes to a graph, as long as each node
 
 `addNode(myGraph, "Node 3");`
 
+![Nodes](https://i.ibb.co/VJzjxJm/image.png)
+
 # Adding a links to a graph
 The `addLink()` function is used to add a new edge (or link) to an existing graph. The function takes five parameters:
 
@@ -87,11 +89,9 @@ It is important to note that the function does not check if the source and targe
 
 `// Add a link between Node 2 and Node 3 with a weight of 3`
 
-`addLink(myGraph, "Node 2", "Node 3", 3);`
+`addLink(myGraph, "Node 2", "Node 3", 10);`
 
 `// Add a link between Node 2 and Node 3 with default weight of 1`
-
-![Nodes](https://drive.google.com/file/d/18V8FKUkOThOS3QZQjqstW7LeevL95wyp/view?usp=sharing)
 
 `addLink(myGraph, "Node 2", "Node 3";`
 
