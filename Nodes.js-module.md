@@ -23,15 +23,15 @@ The `getNodesByName` function can be used to retrieve one or multiple nodes from
 
 **Example:**
 
-`addNode(graph, 'A', 0);`
+`addNode(graph, 'Node A', 0);`
 
-`addNode(graph, 'A', 1);`
+`addNode(graph, 'Node A', 1);`
 
-`addNode(graph, 'B');`
+`addNode(graph, 'Node B');`
 
-`const x = getNodesByName(graph, 'A');`
+`const x = getNodesByName(graph, 'Node A');`
 
-`const y = getNodesByName(graph, 'B');`
+`const y = getNodesByName(graph, 'Node B');`
 
 `console.log(x instaceof Array); //Output: true`
 
@@ -48,14 +48,42 @@ Finally, the function returns the `degree` of the node, which is the number of l
 
 **Example:**
 
-`addNode(graph, 'A');`
+`addNode(graph, 'Node A');`
 
-`addNode(graph, 'B');`
+`addNode(graph, 'Node B');`
 
-`addNode(graph, 'C');`
+`addNode(graph, 'Node C');`
 
-`addLink(graph, 'A', 'C');`
+`addLink(graph, 'Node A', 'Node C');`
 
-`addLink(graph, 'A', 'B');`
+`addLink(graph, 'A', 'Node B');`
 
-`console.log(getNodeDegree(graph, 'A'); //Output: 2`
+`console.log(getNodeDegree(graph, 'Node A'); //Output: 2`
+
+# Find a node neighbors
+Function, `findNeighbors`, returns an array of all the neighbors of a node in a graph.
+
+The function takes in three parameters:
+
+* `graph`: a JavaScript object that represents a graph and has nodes and links properties.
+* `nodeName`: the name (or id if `byNodeId` is `true`) of the node for which the neighbors need to be found.
+* `byNodeId` (optional, default `false`): a Boolean value indicating whether the `nodeName` parameter is the name or id of the node.
+The function iterates over all the links in the graph's links property and checks if the `source` or `target` node of the link matches the `nodeName` (or `id` if `byNodeId` is `true`). If the `nodeName` is found as a `source` or `target,` the node is added to the `neighbors` array.
+
+If the `nodeName` is not found in the graph's nodes, the function throws an error with a message indicating that the node does not exist.
+
+Finally, the function returns the array of neighbors of the node.
+
+**Example:**
+
+`addNode(graph, 'Node A');`
+
+`addNode(graph, 'Node B');`
+
+`addNode(graph, 'Node C');`
+
+`addLink(graph, 'Node A', 'Node C');`
+
+`addLink(graph, 'Node A', 'Node B');`
+
+`console.log(findNeihbors(graph, 'Node A'); //Output: ['Node B', 'Node C']`
