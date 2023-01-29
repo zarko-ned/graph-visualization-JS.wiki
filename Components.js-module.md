@@ -52,3 +52,34 @@ Finally, the function returns the number of connected components, which is store
 `addLink(graph, 'Node A', 'Node C');`
 
 `console.log(numberOfConnectedComponents(graph)); //Output: 2`
+
+# Get subgraph of a graph by connected component
+The `getSubgraph` function returns a subgraph of the input graph graph, consisting of a given connected component `connectedComponent`. The output subgraph is an object with two properties, `nodes` and `links`, that store the nodes and links of the subgraph, respectively.
+
+The function starts by initializing an empty subgraph `subgraph`.
+
+Next, it adds all nodes in the connected component `connectedComponent` to the `subgraph.nodes` array.
+
+Finally, it adds all links from `graph.links` that have both their source and target in the connected component to the `subgraph.links` array.
+
+The function returns the `subgraph` object as its result.
+
+**Example:**
+
+`addNode(graph, 'Node A');`
+
+`addNode(graph, 'Node B');`
+
+`addNode(graph, 'Node C');`
+
+`addNode(graph, 'Node D');`
+
+`addLink(graph, 'Node A', 'Node B');`
+
+`addLink(graph, 'Node A', 'Node C');`
+
+`let components = connectedComponents(graph);`
+
+`Get new graph object`
+
+`let subraph = getSubgraph(g, components[0]);`
