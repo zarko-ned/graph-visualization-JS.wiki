@@ -92,8 +92,9 @@ It is important to note that the function does not check if the source and targe
 
 `// Add a link between Node 2 and Node 3 with default weight of 1`
 
-`addLink(myGraph, "Node 2", "Node 3";`
+`addLink(myGraph, "Node 2", "Node 3");`
 
+![Links](https://i.ibb.co/0jJssfp/image.png)
 # The number of nodes in a graph
 The `numberOfNodes()` function is a simple utility function that takes a single parameter graph, which is the graph object for which the number of nodes is to be calculated.
 
