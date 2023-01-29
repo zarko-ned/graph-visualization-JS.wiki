@@ -24,4 +24,4 @@ The `visited` object keeps track of which nodes have been visited, and the `dfs`
 
 `addLink(graph, 'Node A', 'Node C');`
 
-`console.log(connectedComponents(graph)); //Output: Array of length 2
+`console.log(connectedComponents(graph)); //Output: Array of length 2`
