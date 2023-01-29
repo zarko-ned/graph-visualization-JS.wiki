@@ -45,3 +45,17 @@ The function iterates over the `links` property of the graph object and checks i
 The function keeps track of the number of links that have the node identifier (`nodeName`) as their source or target and stores this count in the `degree` variable.
 
 Finally, the function returns the `degree` of the node, which is the number of links that are connected to it.
+
+**Example:**
+
+`addNode(graph, 'A');`
+
+`addNode(graph, 'B');`
+
+`addNode(graph, 'C');`
+
+`addLink(graph, 'A', 'C');`
+
+`addLink(graph, 'A', 'B');`
+
+`console.log(getNodeDegree(graph, 'A'); //Output: 2`
