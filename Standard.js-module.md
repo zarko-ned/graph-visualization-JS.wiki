@@ -16,13 +16,13 @@ The `createGraph()` function can be used as a starting point for building more c
 
 `const myGraph = createGraph();`
 
-# Adding node to graph
+# Adding nodes to a graph
 The `addNode()` function is used to add a new node (or vertex) to an existing graph. The function takes four parameters:
 
 * `graph`: The graph object to which the new node will be added. This should be the object returned by the createGraph() function or a similar function.
 * `nodeName`: A string representing the name of the new node.
 * `nodeId`: A unique identifier for the new node. If this parameter is not provided, the function will automatically assign an ID to the node by taking the maximum existing ID + 1.
-* `size`: The size of the node, this is an optional parameter with default value 3.
+* `size`: The size of the node, this is an optional parameter with default value 10.
 
 The function starts by creating a new variable `newNode` which will hold the properties of the new node.
 
@@ -51,7 +51,7 @@ This function can be used to add multiple nodes to a graph, as long as each node
 
 `addNode(myGraph, "Node 3");`
 
-# Adding link to graph
+# Adding a links to a graph
 The `addLink()` function is used to add a new edge (or link) to an existing graph. The function takes five parameters:
 
 * `graph`: The graph object to which the new edge will be added. This should be the object returned by the `createGraph()` function or a similar function.
@@ -90,6 +90,8 @@ It is important to note that the function does not check if the source and targe
 `addLink(myGraph, "Node 2", "Node 3", 3);`
 
 `// Add a link between Node 2 and Node 3 with default weight of 1`
+
+![Nodes](https://drive.google.com/file/d/18V8FKUkOThOS3QZQjqstW7LeevL95wyp/view?usp=sharing)
 
 `addLink(myGraph, "Node 2", "Node 3";`
 
