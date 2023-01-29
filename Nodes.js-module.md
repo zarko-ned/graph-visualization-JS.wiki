@@ -37,3 +37,11 @@ The `getNodesByName` function can be used to retrieve one or multiple nodes from
 
 `console.log(y instaceof Array); //Output: false`
 
+# Get a node degree
+The `getNodeDegree` function takes a graph object and a node identifier (`nodeName`) as input parameters. It also takes an optional parameter `byNodeId`, which determines whether the node identifier is a node name (default) or a node id.
+
+The function iterates over the `links` property of the graph object and checks if the node identifier (`nodeName`) matches either the source or target of a link. If the `byNodeId` parameter is set to `true`, the function will look for a node with the same id as `nodeName` in the `nodes` property of the graph object. If the `byNodeId` parameter is not set or is set to `false`, the function will look for a node with the same name as `nodeName`. If a node with the specified identifier is not found, the function throws an error.
+
+The function keeps track of the number of links that have the node identifier (`nodeName`) as their source or target and stores this count in the `degree` variable.
+
+Finally, the function returns the `degree` of the node, which is the number of links that are connected to it.
