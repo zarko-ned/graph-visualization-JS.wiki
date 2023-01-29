@@ -56,7 +56,7 @@ Finally, the function returns the `degree` of the node, which is the number of l
 
 `addLink(graph, 'Node A', 'Node C');`
 
-`addLink(graph, 'A', 'Node B');`
+`addLink(graph, 'Node A', 'Node B');`
 
 `console.log(getNodeDegree(graph, 'Node A'); //Output: 2`
 
