@@ -70,9 +70,13 @@ The function returns the node group element, which can be used to further manipu
 
 `const node = simulationNode(graph, 'blue');`
 
+![Nodes 1](https://i.ibb.co/8s76w5Y/image.png)
+
 `// Simulate a nodes with default red color`
 
 `const node = simulationNode(graph);`
+
+![Nodes 2](https://i.ibb.co/4mpTzpj/image.png)
 
 # Show nodes names
 
