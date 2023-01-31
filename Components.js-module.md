@@ -28,6 +28,8 @@ The `visited` object keeps track of which nodes have been visited, and the `dfs`
 
 `console.log(connectedComponents(graph)); //Output: Two arrays. Array 1: ['Node A', 'Node B', 'Node C'], Array 2: ['Node 2']`
 
+![Simple components](https://i.ibb.co/LQMgjD5/image.png)
+
 # Get number of connected components in graph
 The `numberOfConnectedComponents` calculates the number of connected components in a given graph. The input `graph` is an object that contains nodes and links, which are used to form an adjacency list representation of the graph.
 
