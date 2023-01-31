@@ -163,6 +163,8 @@ Then, it schedules a new function using `setTimeout `to change the color back to
 
 `changeNodeColorTime(graph, "Node A", "red",3000);`
 
+![Changing node color](https://im5.ezgif.com/tmp/ezgif-5-7f1bb5362b.gif)
+
 # Converting undirected graph to directed
 The `directedGraph` function is used to create a directed graph (a graph in which edges have a direction) in an SVG (Scalable Vector Graphics) element. The function takes in one parameter, `svg`, which is the SVG element in which the graph will be rendered.
 
