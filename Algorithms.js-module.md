@@ -1,8 +1,8 @@
 # About module
 This module contains the necessary algorithms for graph manipulation.
 
-# BFS (Breadth-First Search) algorithm
-BFS (Breadth-First Search) is a graph traversal algorithm that visits all the vertices of a graph in breadth-first order.
+# BFS (Breadth - First Search) algorithm
+BFS (Breadth - First Search) is a graph traversal algorithm that visits all the vertices of a graph in breadth-first order.
 
 The `bfs` function takes 3 parameters:
 - `graph`: A data structure representing a graph. It contains a set of nodes and links between them.
@@ -26,10 +26,30 @@ The function returns an array of neighbors for the given node.
 
 **Example:**
 
-`// Define what to do for current node`
+`//Define what to do for current node`
 
 `const visitFn = node => console.log('Node name: ' + node.name + ' Node ID: ' + node.id);`
 
-`// Call BFS algorithm`
+`//Call BFS algorithm`
 
 `bfs(graph, startNode, visitFn);`
+
+# DFS (Depth - First Search) algorithm
+The `dfs` function is an implementation of the depth-first search algorithm for a graph data structure.
+
+The function takes three parameters:
+
+* `graph`: An object representing the graph. It must contain a `nodes `property that is an array of nodes, and a `links` property that is an array of links between nodes.
+* `startNode`: The node to start the search from. It can be either a node object with a name property or a string representing the node `name`.
+* `visitFn`: A callback function that will be called for each visited node.
+
+The function also uses an inner `findNeighbors` function to get an array of neighbors for a given node. The `findNeighbors` function takes two parameters:
+
+* `graph`: The graph object.
+* `nodeName`: The node name or node id.
+
+The `dfs` function creates a stack for storing the nodes to visit and a set for storing the visited nodes. The start node is added to the stack and marked as visited.
+
+While the stack is not empty, the function pops the top node from the stack, calls the visit function on the node, and gets the neighbors of the current node. For each neighbor of the current node, if it has not been visited, the neighbor is added to the stack and marked as visited.
+
+The algorithm continues until all nodes have been visited.
