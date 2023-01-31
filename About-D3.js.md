@@ -9,4 +9,6 @@ D3 is also highly extensible, allowing developers to add their own layout algori
 
 Overall, D3.js is a powerful tool for creating dynamic and engaging network visualizations in web browsers. Its flexibility, extensibility and built-in support for force-directed layouts make it a great choice for creating data-driven network visualizations.
 
+![D3](https://avatars.githubusercontent.com/u/1562726?s=280&v=4)
+
 Official site: https://d3js.org/
