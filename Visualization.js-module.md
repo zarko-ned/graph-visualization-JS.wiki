@@ -38,11 +38,15 @@ The function, called `simulationLink`, takes in a graph object and two optional 
 
 `// Simulate a links with blue color and link width 5`
 
-`const a line = simulationLink(graph, 'blue', 5);`
+`const link = simulationLink(graph, 'blue', 5);`
+
+![Link 1](https://i.ibb.co/j3Y2pH6/image.png)
 
 `// Simulate a links with default orange color and link width 10`
 
-`const line = simulationLink(graph, 10);`
+`const link = simulationLink(graph, 'orange', 10);`
+
+![Links 2](https://i.ibb.co/B6grV3v/image.png)
 
 # Simulation a node in a graph
 
