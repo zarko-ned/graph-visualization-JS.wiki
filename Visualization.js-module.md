@@ -23,7 +23,8 @@ Finally, the function returns the simulation object, which can be used to start 
 
 `const simulation = forceSimulation(graph);`
 
-// Simulate a graph where length of link is 150px
+`// Simulate a graph where length of link is 150px`
+
 `const simulation = forceSimulation(graph, 150);`
 
 # Simulation a link in a graph
