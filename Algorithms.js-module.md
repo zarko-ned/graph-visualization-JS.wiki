@@ -67,3 +67,18 @@ The algorithm continues until all nodes have been visited.
 `// Call DFS algorithm`
 
 `dfs(graph, startNode, visitFn);`
+
+# Finding similar node groups of a graph
+The function `findSimilarNodeGroups` takes a graph and a metric function as arguments. The function returns an array of groups, where each group is an array of nodes that are similar to each other based on the metric.
+
+The function first initializes an array `groups` to store the similar node groups, and a set `visited` to keep track of nodes that have already been visited. The function then iterates over all the nodes in the graph. For each node, if it hasn't been visited, the function creates a new group, adds the node to the group and visited set, and adds the node's neighbors to a queue. The function then repeatedly takes the first node in the queue, adds it to the group and visited set if it's similar to the original node based on the metric, and adds its neighbors to the queue. The function continues this process until the queue is empty. Finally, the function adds the group to the groups array.
+
+The findNeighbors function is a helper function that returns an array of a node's neighbors in the graph.
+
+**Example:**
+
+`// Define a metric, for example metric is nodes with same color`
+
+`const metric = (node1, node2) => node1.color === node2.color;`
+
+`const groups = findSimilarNodeGroups(graph, metric);`
