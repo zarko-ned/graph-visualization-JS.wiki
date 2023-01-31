@@ -1,5 +1,5 @@
 # About module
-This module contains all the necessary functions related to one node in the graph.
+This module contains all the necessary functions related to the nodes in the graph.
 
 # Getting a node by node ID
 The `getNodeById` function is a utility function for retrieving a node from a graph object, based on its `id`. The function takes two arguments as input: `graph` object and `id`. It searches the `nodes` array of the `graph` object for a node with a matching `id` property, and returns that node.
