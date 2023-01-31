@@ -10,5 +10,3 @@ D3.js library including is possible via the `script` tag: `<script src="https://
 
 # Including module modules of a interface
 The modules of this interface including is also possible via the `script` tag. For example if you want to include `Visualization.js` module you should type: `<script src="Visualization.js"></script>`. If you want add for example and Algorithms.js module, just type below `<script src="Algorithms.js"></script>`
-
-# Simple graph example
