@@ -26,9 +26,10 @@ The function returns an array of neighbors for the given node.
 
 **Example:**
 
-// Define what to do for current node
-const visitFn = node => console.log('Node name: ' + node.name + ' Node ID: ' + node.id);
+`// Define what to do for current node`
 
-// Call BFS algorithm
+`const visitFn = node => console.log('Node name: ' + node.name + ' Node ID: ' + node.id);`
 
-bfs(graph, startNode, visitFn);
+`// Call BFS algorithm`
+
+`bfs(graph, startNode, visitFn);`
