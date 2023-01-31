@@ -29,7 +29,7 @@ The function returns an array of neighbors for the given node.
 `//Define what to do for current node`
 
 `const visitFn = (node) => {
-  console.log(`Visited node: ${node.name} - ${node.id}`);
+  console.log('Visited node: ' + node.name + ' ' + node.id);
 };`
 
 `//Call BFS algorithm`
@@ -61,7 +61,7 @@ The algorithm continues until all nodes have been visited.
 `//Define what to do for current node`
 
 `const visitFn = (node) => {
-  console.log(`Visited node: ${node.name} - ${node.id}`);
+   console.log('Visited node: ' + node.name + ' ' + node.id);
 };`
 
 `//Call DFS algorithm`
