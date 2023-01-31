@@ -28,7 +28,9 @@ The function returns an array of neighbors for the given node.
 
 `//Define what to do for current node`
 
-`const visitFn = node => console.log('Node name: ' + node.name + ' Node ID: ' + node.id);`
+`const visitFn = (node) => {
+  console.log(`Visited node: ${node.name} - ${node.id}`);
+};`
 
 `//Call BFS algorithm`
 
@@ -53,3 +55,15 @@ The `dfs` function creates a stack for storing the nodes to visit and a set for 
 While the stack is not empty, the function pops the top node from the stack, calls the visit function on the node, and gets the neighbors of the current node. For each neighbor of the current node, if it has not been visited, the neighbor is added to the stack and marked as visited.
 
 The algorithm continues until all nodes have been visited.
+
+**Example:**
+
+`//Define what to do for current node`
+
+`const visitFn = (node) => {
+  console.log(`Visited node: ${node.name} - ${node.id}`);
+};`
+
+`//Call DFS algorithm`
+
+`dfs(graph, startNode, visitFn);`
