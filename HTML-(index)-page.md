@@ -3,4 +3,6 @@ The index page represents the web page that generates the desired graph. This fi
 First, it is necessary to define the graph are, using the `svg` element. For example, create a area for graph with 960px width and 600px height:
 `<svg width="960" height="600"></svg>`.
 
-D3.js library inclusion is possible via the `script` tag: `<script src="https://d3js.org/d3.v4.min.js"></script>`.
+D3.js library including is possible via the `script` tag: `<script src="https://d3js.org/d3.v4.min.js"></script>`.
+
+Modules of this interface including is also possible via the `script` tag. For example if you want to include `Visualization.js` module you should type: `<script src="Visualization.js"></script>`. If you want add for example and Algorithms.js module, just type below `<script src="Algorithms.js"></script>`
