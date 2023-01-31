@@ -191,6 +191,10 @@ Finally, a 'path' element is appended to the marker. This 'path' element defines
 
 `directedGraph(svg);`
 
+![Directed graph 1](https://i.ibb.co/y68Q80C/image.png)
+
+![Directed graph 2](https://i.ibb.co/cFhc05g/image.png)
+
 # Get data about node by clicking it
 
 The `clickedNode` function is a simple function that is intended to be used as an event handler for click events on nodes in a graph.
