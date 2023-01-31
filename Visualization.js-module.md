@@ -200,7 +200,9 @@ Finally, a 'path' element is appended to the marker. This 'path' element defines
 The `clickedNode` function is a simple function that is intended to be used as an event handler for click events on nodes in a graph.
 It takes one parameter, data, which is an object that holds the data of the node that was clicked.
 
-It uses the `alert()` function to display a message box containing the name and ID of the clicked node
+It uses the `alert()` function to display a message box containing the name and ID of the clicked node.
+
+![Clicked node](https://i.ibb.co/MBNvkbz/image.png)
 
 # ❗ ATTENTION ❗
 It is recommended to use all functions from this module at the end, and after calling functions: `forceSimulation`, `simulationLink` and `simulationNode`!
