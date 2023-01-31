@@ -58,12 +58,12 @@ The algorithm continues until all nodes have been visited.
 
 **Example:**
 
-`//Define what to do for current node`
+`// Define what to do for current node`
 
 `const visitFn = (node) => {
    console.log('Visited node: ' + node.name + ' ' + node.id);
 };`
 
-`//Call DFS algorithm`
+`// Call DFS algorithm`
 
 `dfs(graph, startNode, visitFn);`
