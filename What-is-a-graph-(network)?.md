@@ -1,4 +1,4 @@
-# What is graph?
+# What is a graph?
 In graph theory, a graph is a collection of vertices (also known as nodes) and edges that connect them. The edges can be directed (also known as arcs) or undirected, and they can have a weight or not.
 
 **A network** is a type of graph that represents a system of interconnected **entities**, such as a transportation network, a social network, or a communication network.
